@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="個人作品集，收藏設計探索、網頁作品與日常靈感。">
+  <title>Portfolio — 個人作品集</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/site.css">
+  </head>
+  <body>
+     <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-md navbar-dark" aria-label="主要導覽">
+      <div class="site-shell nav-inner">
+        <a class="navbar-brand brand" href="#home" aria-label="江旻騏的小屋，回到首頁">
+          <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M3 3h20v20H3z" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M13 13h20v20H13z" fill="#111" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M19 19h8v8h-8z" fill="currentColor"/>
+          </svg>
+          <span>江旻騏的小屋</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="開啟導覽選單">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <div class="navbar-nav ms-auto align-items-md-center">
+            <a class="nav-link active" href="#home" aria-current="page">首頁</a>
+            <a class="nav-link" href="#work">作品集</a>
+            <a class="nav-link" href="#about">關於我</a>
+            <a class="nav-link contact-nav" href="#contact">聯絡我 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero site-shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span>PERSONAL PORTFOLIO</span><span class="eyebrow-rule"></span></div>
+          <h1 id="hero-title">歡迎來到<br>江旻騏的網頁</h1>
+          <p class="hero-description">這裡收藏我的設計探索、網頁作品<br class="desktop-break">與日常靈感，歡迎一起發現。</p>
+          <div class="hero-actions">
+            <a class="btn primary-action" href="#work">探索作品 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="text-action" href="#about">認識我 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure class="form-figure carousel slide" id="heroCarousel" aria-label="主視覺圖片輪播" aria-roledescription="輪播圖">
+          <div class="carousel-inner">
+            <div class="carousel-item active" data-figure="FIG. 01" data-title="PHOTO GALLERY" role="group" aria-roledescription="投影片" aria-label="第 1 張，共 3 張">
+              <div class="art-stage image-stage">
+                <img src="https://i.pinimg.com/736x/13/5d/f6/135df6ea2e7046fb015138a557410ddf.jpg" alt="輪播照片 1">
+              </div>
+            </div>
+            <div class="carousel-item" data-figure="FIG. 02" data-title="PHOTO GALLERY" role="group" aria-roledescription="投影片" aria-label="第 2 張，共 3 張">
+              <div class="art-stage image-stage"><img src="https://i.pinimg.com/736x/8e/f1/ad/8ef1ad5746a9577039078ba4f6dadd7d.jpg" alt="輪播照片 2"></div>
+            </div>
+            <div class="carousel-item" data-figure="FIG. 03" data-title="PHOTO GALLERY" role="group" aria-roledescription="投影片" aria-label="第 3 張，共 3 張">
+              <div class="art-stage image-stage"><img src="https://i.pinimg.com/736x/92/57/66/9257662c94dc97d1db8a63cc1a8b191f.jpg" alt="輪播照片 3"></div>
+            </div>
+          </div>
+          <figcaption class="carousel-caption-bar">
+            <div class="figure-label" aria-live="off"><span id="figure-number">FIG. 01</span><span id="figure-title">PHOTO GALLERY</span></div>
+            <div class="carousel-tools">
+              <div class="carousel-indicators" aria-label="選擇圖片">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="第 1 張圖片"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="第 2 張圖片"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="第 3 張圖片"></button>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="上一張圖片"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="下一張圖片"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+              <button class="carousel-play" type="button" aria-label="暫停自動播放" title="暫停自動播放"><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12m6-12v12"/></svg><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 10 6-10 6z"/></svg></button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="work-section site-shell" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><div class="section-kicker">01 / SELECTED WORK</div><h2 id="work-title">精選作品</h2></div>
+        <p>從概念到呈現，探索不同形式的設計。</p>
+      </div>
+      <div class="row g-4 work-grid">
+        <div class="col-md-6">
+          <button class="work-card" type="button" data-project="forma" aria-label="查看 Forma 品牌識別設計">
+            <div class="work-meta"><div><span class="work-category">BRAND IDENTITY</span><h3>Forma 品牌識別</h3></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+          </button>
+        </div>
+        <div class="col-md-6">
+          <button class="work-card" type="button" data-project="field" aria-label="查看 Field Notes 數位刊物設計">
+            <div class="work-meta"><div><span class="work-category">EDITORIAL DESIGN</span><h3>Field Notes 數位刊物</h3></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="site-shell about-grid">
+        <div><div class="section-kicker">02 / ABOUT</div><h2 id="about-title">關於我</h2></div>
+        <p>我是一隻甚麼都喜歡搞的小魔物，專門做了一個網頁展示我的作品。這裡會不定時更新我最新的設計和作品，歡迎喜歡我的作品的人下載以及分享。</p>
+      </div>
+    </section>
+    <footer class="site-footer" id="contact">
+      <div class="site-shell footer-inner">
+        <div><div class="section-kicker">03 / CONTACT</div><h2>聯絡我</h2><p>有合作想法或問題，歡迎來信。</p></div>
+        <div class="contact-details">
+          <div>信箱：<a class="email-link" href="mailto:mkelaiy404@gmail.com">mkelaiy404@gmail.com <span aria-hidden="true">↗</span></a></div>
+          <div>電話號碼：<a class="email-link" href="tel:0800880996">0800880996</a></div>
+        </div>
+        <div class="footer-credit">PORTFOLIO<span>.</span></div>
+      </div>
+    </footer>
+  </main>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-body">
+      <button class="dialog-close" type="button" aria-label="關閉作品介紹">×</button>
+      <div class="section-kicker" id="dialog-category"></div>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <button class="btn primary-action dialog-done" type="button">返回作品集 <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/site.js"></script>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
